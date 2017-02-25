@@ -21,7 +21,8 @@ network_interfaces:
 
 - device: br0
   description: bridge 1
-  bridge_ports: "eth0 eth1"
+  bridge:
+      ports: "eth0 eth1"
 ```
 
 ### This should result in something like this
